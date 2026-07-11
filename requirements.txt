@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+pytest
+hmmlearn
+yfinance
+jupyter
+cvxpy
